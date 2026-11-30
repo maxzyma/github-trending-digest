@@ -49,6 +49,7 @@ title: GitHub Trending Digest
 ## Daily Analysis
 
 - [2026-11-29](daily/2026-11-29-analysis) — 同一份 16 项名单连续第十天原样上榜；周日日增合计降到 8,468，app-store-compliance 逆势涨到 +908，last30days 三天连发三个版本并接入掘金、V2EX，Ghost Downloader 和 AutoClip 各自连发补丁版。
+- [2026-11-28](daily/2026-11-28-analysis) — 同一份 16 项名单连续第九天原样上榜；周六日增合计 9,815，superpowers 回升到 +922，last30days 三天发出 v4.7.0 到 v4.8.1 并接入掘金，app-store-compliance 和 AutoClip 也在本周后半段各发两版。
 - [2026-11-25](daily/2026-11-25-analysis) — 同一份 16 项名单连续第六天原样上榜；AutoClip 发布 v1.6.0 加入直播回放剪辑，firecrawl 合入 33 个提交推进 API 模块化，last30days 又补九个安全加固提交，CLI-Anything 日增回升到 +1,074。
 - [2026-11-24](daily/2026-11-24-analysis) — 同一份 16 项名单连续第五天原样上榜；日增合计回升两成，nginx 发布 ssl_early_data 漏洞修复版，last30days 一夜合入至少十个安全加固提交，Claude-BugHunter 今日 +2,029 星。
 - [2026-11-23](daily/2026-11-23-analysis) — 同一份 16 项名单连续第四天原样上榜；周一日增合计再降，stitch-skills 和 last30days 逆势走高，AutoClip 给诊断接口补索引，opensre 照常出日版。
