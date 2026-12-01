@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-01](daily/2026-12-01-analysis) — 同一份 16 项名单连续第十二天原样上榜，日增合计回升到 10,132；OpenVINO 2026.5.0 带来 GGUF 前端预览和 3-bit 压缩，diagram-design 内置 MCP 服务器，AutoClip v1.6.5 一键去停顿。
 - [2026-11-30](daily/2026-11-30-analysis) — 同一份 16 项名单连续第十一天原样上榜；Claude-BugHunter 一夜修了三个安全公告，并把报告引用数核实为 608 条；AutoClip v1.6.4 上线风格克隆和 ChatGPT 订阅登录，日增合计小降到 8,114。
 - [2026-11-29](daily/2026-11-29-analysis) — 同一份 16 项名单连续第十天原样上榜；周日日增合计降到 8,468，app-store-compliance 逆势涨到 +908，last30days 三天连发三个版本并接入掘金、V2EX，Ghost Downloader 和 AutoClip 各自连发补丁版。
 - [2026-11-28](daily/2026-11-28-analysis) — 同一份 16 项名单连续第九天原样上榜；周六日增合计 9,815，superpowers 回升到 +922，last30days 三天发出 v4.7.0 到 v4.8.1 并接入掘金，app-store-compliance 和 AutoClip 也在本周后半段各发两版。
