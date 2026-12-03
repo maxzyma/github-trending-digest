@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-03](daily/2026-12-03-analysis) — 16 项名单连续第十四天原样上榜，日增合计 9,686；last30days-skill 发布 v4.9.0 并默认接入新闻 RSS，AutoClip 隔天再发 v1.6.7 修模型接入，Claude-BugHunter 把公开漏洞报告样本从 608 扩到 633。
 - [2026-12-02](daily/2026-12-02-analysis) — 16 项名单连续第十三天原样上榜，日增合计 10,389；AutoClip v1.6.6 能把剪好的时间线导进 Premiere、达芬奇、Final Cut 和剪映，stitch-skills 与 firecrawl 集中做安全修补，superpowers 总星数反比昨天少 360。
 - [2026-12-01](daily/2026-12-01-analysis) — 同一份 16 项名单连续第十二天原样上榜，日增合计回升到 10,132；OpenVINO 2026.5.0 带来 GGUF 前端预览和 3-bit 压缩，diagram-design 内置 MCP 服务器，AutoClip v1.6.5 一键去停顿。
 - [2026-11-30](daily/2026-11-30-analysis) — 同一份 16 项名单连续第十一天原样上榜；Claude-BugHunter 一夜修了三个安全公告，并把报告引用数核实为 608 条；AutoClip v1.6.4 上线风格克隆和 ChatGPT 订阅登录，日增合计小降到 8,114。
