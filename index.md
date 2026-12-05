@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-05](daily/2026-12-05-analysis) — 连续十五天未变的名单整体换掉，11 项里 7 项首次上榜：吴恩达的桌面 Agent openworker、生成式界面框架 openui 和红队 Agent Decepticon 进榜，mattpocock/skills 回到榜首。
 - [2026-12-04](daily/2026-12-04-analysis) — 16 项名单连续第十五天原样上榜，日增合计 9,603；Ghost Downloader 发布 v4.6.4，app-store-compliance 把插件包从 1,448 KiB 压到 459 KiB，Claude-BugHunter 集中加固 HackerOne 范围导入与 OSINT 面板。
 - [2026-12-03](daily/2026-12-03-analysis) — 16 项名单连续第十四天原样上榜，日增合计 9,686；last30days-skill 发布 v4.9.0 并默认接入新闻 RSS，AutoClip 隔天再发 v1.6.7 修模型接入，Claude-BugHunter 把公开漏洞报告样本从 608 扩到 633。
 - [2026-12-02](daily/2026-12-02-analysis) — 16 项名单连续第十三天原样上榜，日增合计 10,389；AutoClip v1.6.6 能把剪好的时间线导进 Premiere、达芬奇、Final Cut 和剪映，stitch-skills 与 firecrawl 集中做安全修补，superpowers 总星数反比昨天少 360。
