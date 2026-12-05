@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-05",
+  "weekday": "周六",
+  "count": 11,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars_today": "694",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "language": "C++",
+      "stars_today": "49",
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars_today": "231",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 4,
+      "repo": "andrewyng/openworker",
+      "language": "Python",
+      "stars_today": "297",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!"
+    },
+    {
+      "rank": 5,
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "language": "Kotlin",
+      "stars_today": "59",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty"
+    },
+    {
+      "rank": 6,
+      "repo": "ravindu644/Droidspaces-OSS",
+      "language": "Python",
+      "stars_today": "135",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 7,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "TypeScript",
+      "stars_today": "28",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "language": "TypeScript",
+      "stars_today": "66",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": 9,
+      "repo": "cursor/plugins",
+      "language": "TypeScript",
+      "stars_today": "279",
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "rank": 10,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "stars_today": "158",
+      "description": "TradingAgents: Towards Agentic Finance Research"
+    },
+    {
+      "rank": 11,
+      "repo": "TauricResearch/TradingAgents",
+      "language": "",
+      "stars_today": "215",
+      "description": ""
+    }
+  ]
+}
