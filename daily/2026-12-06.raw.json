@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "weekday": "周日",
+  "count": 14,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "Infisical/infisical",
+      "language": "TypeScript",
+      "stars_today": "499",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "rank": 2,
+      "repo": "jundot/omlx",
+      "language": "Python",
+      "stars_today": "81",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "rank": 3,
+      "repo": "unslothai/unsloth",
+      "language": "Python",
+      "stars_today": "181",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars_today": "1,125",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 5,
+      "repo": "bitcoin/bitcoin",
+      "language": "C++",
+      "stars_today": "307",
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "rank": 6,
+      "repo": "Niko1221/Strata",
+      "language": "C++",
+      "stars_today": "804",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "rank": 7,
+      "repo": "ggml-org/llama.cpp",
+      "language": "C++",
+      "stars_today": "173",
+      "description": "LLM inference in C/C++"
+    },
+    {
+      "rank": 8,
+      "repo": "cursor/plugins",
+      "language": "TypeScript",
+      "stars_today": "274",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": 9,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars_today": "964",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 10,
+      "repo": "Alishahryar1/free-claude-code",
+      "language": "Python",
+      "stars_today": "397",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "rank": 11,
+      "repo": "figma/mcp-server-guide",
+      "language": "Python",
+      "stars_today": "14",
+      "description": "A guide on how to use the Figma MCP server"
+    },
+    {
+      "rank": 12,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "stars_today": "345",
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "rank": 13,
+      "repo": "VoltAgent/awesome-design-md",
+      "language": "TypeScript",
+      "stars_today": "1,600",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "rank": 14,
+      "repo": "ArnasDon/wacrm",
+      "language": "",
+      "stars_today": "167",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    }
+  ]
+}
