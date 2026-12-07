@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "weekday": "周一",
+  "count": 12,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "Niko1221/Strata",
+      "language": "C++",
+      "stars_today": "1,170",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "language": "C++",
+      "stars_today": "276",
+      "description": "Bitcoin Core integration/staging tree"
+    },
+    {
+      "rank": 3,
+      "repo": "andrewyng/openworker",
+      "language": "Python",
+      "stars_today": "427",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar"
+    },
+    {
+      "rank": 4,
+      "repo": "jundot/omlx",
+      "language": "Python",
+      "stars_today": "306",
+      "description": "Local inference engine optimized for NVIDIA Blackwell"
+    },
+    {
+      "rank": 5,
+      "repo": "jesdga95/basalt",
+      "language": "C++",
+      "stars_today": "304",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+    },
+    {
+      "rank": 6,
+      "repo": "Infisical/infisical",
+      "language": "TypeScript",
+      "stars_today": "702",
+      "description": "Chrome DevTools for coding agents"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "stars_today": "405",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+    },
+    {
+      "rank": 8,
+      "repo": "RinDig/icm-architect",
+      "language": "Python",
+      "stars_today": "2,723",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "rank": 9,
+      "repo": "unslothai/unsloth",
+      "language": "Python",
+      "stars_today": "476",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 10,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars_today": "1,056",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+    },
+    {
+      "rank": 11,
+      "repo": "ArnasDon/wacrm",
+      "language": "TypeScript",
+      "stars_today": "357",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 12,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars_today": "73",
+      "description": ""
+    }
+  ]
+}
