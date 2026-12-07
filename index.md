@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-07](daily/2026-12-07-analysis) — Strata 升到榜首，从它分出的 Blackwell 专用引擎 basalt 同日首次上榜，本地推理四项在榜；icm-architect 拿下全榜最高的 +2,723，它主张「用文件夹结构给 Agent 编排工作」。
 - [2026-12-06](daily/2026-12-06-analysis) — 本地大模型推理四项同榜：新面孔 Strata 建仓十周攒到 5.2 万星，omlx、unsloth、llama.cpp 回榜；awesome-design-md、openui 和 Figma 官方 MCP 指南撑起「让 Agent 做界面」这条线，Infisical 升到榜首。
 - [2026-12-05](daily/2026-12-05-analysis) — 连续十五天未变的名单整体换掉，11 项里 7 项首次上榜：吴恩达的桌面 Agent openworker、生成式界面框架 openui 和红队 Agent Decepticon 进榜，mattpocock/skills 回到榜首。
 - [2026-12-04](daily/2026-12-04-analysis) — 16 项名单连续第十五天原样上榜，日增合计 9,603；Ghost Downloader 发布 v4.6.4，app-store-compliance 把插件包从 1,448 KiB 压到 459 KiB，Claude-BugHunter 集中加固 HackerOne 范围导入与 OSINT 面板。
