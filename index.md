@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-08](daily/2026-12-08-analysis) — 本地推理扩到五项，magnitude 时隔三个月回榜，带来 1.1T 参数 MoE 模型的支持；OpenCLI 首次上榜，让 Agent 借用已登录的浏览器操作网站；两份老牌 awesome 清单同日回流。
 - [2026-12-07](daily/2026-12-07-analysis) — Strata 升到榜首，从它分出的 Blackwell 专用引擎 basalt 同日首次上榜，本地推理四项在榜；icm-architect 拿下全榜最高的 +2,723，它主张「用文件夹结构给 Agent 编排工作」。
 - [2026-12-06](daily/2026-12-06-analysis) — 本地大模型推理四项同榜：新面孔 Strata 建仓十周攒到 5.2 万星，omlx、unsloth、llama.cpp 回榜；awesome-design-md、openui 和 Figma 官方 MCP 指南撑起「让 Agent 做界面」这条线，Infisical 升到榜首。
 - [2026-12-05](daily/2026-12-05-analysis) — 连续十五天未变的名单整体换掉，11 项里 7 项首次上榜：吴恩达的桌面 Agent openworker、生成式界面框架 openui 和红队 Agent Decepticon 进榜，mattpocock/skills 回到榜首。
