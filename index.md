@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-10](daily/2026-12-10-analysis) — magnitude 带着多 GPU 支持升到榜首，hindsight 换了组织名后回榜、单日 +1,573；LangBot、sellbird 和 Decepticon 把 Agent 接进聊天群、销售邮箱和渗透测试，本地 AI 工作室 locally-uncensored 首次上榜。
 - [2026-12-09](daily/2026-12-09-analysis) — Helm、Flux、Rancher、Harbor、Prometheus、Loki 和 Elasticsearch 七个云原生老项目同日上榜；chrome-devtools-mcp 升到榜首，ruflo 带着 v3.85 回榜；当天加星最多的仍是 icm-architect（+1,709）。
 - [2026-12-08](daily/2026-12-08-analysis) — 本地推理扩到五项，magnitude 时隔三个月回榜，带来 1.1T 参数 MoE 模型的支持；OpenCLI 首次上榜，让 Agent 借用已登录的浏览器操作网站；两份老牌 awesome 清单同日回流。
 - [2026-12-07](daily/2026-12-07-analysis) — Strata 升到榜首，从它分出的 Blackwell 专用引擎 basalt 同日首次上榜，本地推理四项在榜；icm-architect 拿下全榜最高的 +2,723，它主张「用文件夹结构给 Agent 编排工作」。
