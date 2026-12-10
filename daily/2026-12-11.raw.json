@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-11",
+  "weekday": "周五",
+  "count": 12,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "langbot-app/LangBot",
+      "language": "Python",
+      "stars_today": "845",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    },
+    {
+      "rank": 2,
+      "repo": "magnitudedev/magnitude",
+      "language": "Rust",
+      "stars_today": "1,750",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+    },
+    {
+      "rank": 3,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars_today": "438",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
+      "rank": 4,
+      "repo": "forcedotcom/sf-skills",
+      "language": "Python",
+      "stars_today": "4",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+    },
+    {
+      "rank": 5,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars_today": "376",
+      "description": "The agent that grows with you"
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "language": "Python",
+      "stars_today": "2,236",
+      "description": "Hindsight: Agent Memory That Learns"
+    },
+    {
+      "rank": 7,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "language": "CSS",
+      "stars_today": "1,193",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+    },
+    {
+      "rank": 8,
+      "repo": "zed-industries/gpui",
+      "language": "Rust",
+      "stars_today": "918",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+    },
+    {
+      "rank": 9,
+      "repo": "koala73/worldmonitor",
+      "language": "TypeScript",
+      "stars_today": "104",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "rank": 10,
+      "repo": "MiniMax-AI/minimax-code",
+      "language": "TypeScript",
+      "stars_today": "200",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+    },
+    {
+      "rank": 11,
+      "repo": "elastic/elasticsearch",
+      "language": "Java",
+      "stars_today": "233",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine"
+    },
+    {
+      "rank": 12,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "language": "TypeScript",
+      "stars_today": "1,094",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+    }
+  ]
+}
