@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-12",
+  "weekday": "周六",
+  "count": 15,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars_today": "469",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
+      "rank": 2,
+      "repo": "cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "stars_today": "453",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+    },
+    {
+      "rank": 3,
+      "repo": "langbot-app/LangBot",
+      "language": "Python",
+      "stars_today": "1,555",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+    },
+    {
+      "rank": 4,
+      "repo": "koala73/worldmonitor",
+      "language": "TypeScript",
+      "stars_today": "673",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+    },
+    {
+      "rank": 5,
+      "repo": "KKKKhazix/khazix-skills",
+      "language": "Python",
+      "stars_today": "175",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents"
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "language": "Python",
+      "stars_today": "1,288",
+      "description": "Hindsight: Agent Memory That Learns"
+    },
+    {
+      "rank": 7,
+      "repo": "forcedotcom/sf-skills",
+      "language": "Python",
+      "stars_today": "213",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+    },
+    {
+      "rank": 8,
+      "repo": "MiniMax-AI/minimax-code",
+      "language": "TypeScript",
+      "stars_today": "413",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
+    },
+    {
+      "rank": 9,
+      "repo": "MervinPraison/PraisonAI",
+      "language": "Python",
+      "stars_today": "24",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
+    },
+    {
+      "rank": 10,
+      "repo": "DietrichGebert/ponytail",
+      "language": "JavaScript",
+      "stars_today": "645",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+    },
+    {
+      "rank": 11,
+      "repo": "weave-os/router",
+      "language": "Go",
+      "stars_today": "93",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change."
+    },
+    {
+      "rank": 12,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "language": "Lua",
+      "stars_today": "47",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+    },
+    {
+      "rank": 13,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "language": "CSS",
+      "stars_today": "1,312",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+    },
+    {
+      "rank": 14,
+      "repo": "zed-industries/gpui",
+      "language": "Rust",
+      "stars_today": "1,078",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
+    },
+    {
+      "rank": 15,
+      "repo": "xtool-org/xtool",
+      "language": "Swift",
+      "stars_today": "531",
+      "description": ""
+    }
+  ]
+}
