@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-12](daily/2026-12-12-analysis) — Cloudflare、Salesforce 的官方技能包和卡兹克的个人技能合集同日在榜，context-mode 升到榜首；Zed 把界面框架 GPUI 拆成独立仓，MiniMax 的终端编码 Agent 首次进入 tracker，LangBot 以 +1,555 拿下今日最大单日涨幅。
 - [2026-12-10](daily/2026-12-10-analysis) — magnitude 带着多 GPU 支持升到榜首，hindsight 换了组织名后回榜、单日 +1,573；LangBot、sellbird 和 Decepticon 把 Agent 接进聊天群、销售邮箱和渗透测试，本地 AI 工作室 locally-uncensored 首次上榜。
 - [2026-12-09](daily/2026-12-09-analysis) — Helm、Flux、Rancher、Harbor、Prometheus、Loki 和 Elasticsearch 七个云原生老项目同日上榜；chrome-devtools-mcp 升到榜首，ruflo 带着 v3.85 回榜；当天加星最多的仍是 icm-architect（+1,709）。
 - [2026-12-08](daily/2026-12-08-analysis) — 本地推理扩到五项，magnitude 时隔三个月回榜，带来 1.1T 参数 MoE 模型的支持；OpenCLI 首次上榜，让 Agent 借用已登录的浏览器操作网站；两份老牌 awesome 清单同日回流。
