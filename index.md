@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-13](daily/2026-12-13-analysis) — AI 自主渗透测试系统 ARTEX 带着 FBI 通报的背景首次进入 tracker，Cloudflare 的安全审计技能同日在榜；context-mode 守住榜首，OpenBot 和 hermes-agent 回榜，自托管 Agent 平台继续占据榜单中段。
 - [2026-12-12](daily/2026-12-12-analysis) — Cloudflare、Salesforce 的官方技能包和卡兹克的个人技能合集同日在榜，context-mode 升到榜首；Zed 把界面框架 GPUI 拆成独立仓，MiniMax 的终端编码 Agent 首次进入 tracker，LangBot 以 +1,555 拿下今日最大单日涨幅。
 - [2026-12-11](daily/2026-12-11-analysis) — LangBot 升到榜首，magnitude 和 locally-uncensored 都在改多显卡调度；Hermes Agent 发完 v1.0 后回榜，Salesforce、MiniMax 的官方编码工具和 Zed 刚拆出的 GPUI 同日首次进入 tracker。
 - [2026-12-10](daily/2026-12-10-analysis) — magnitude 带着多 GPU 支持升到榜首，hindsight 换了组织名后回榜、单日 +1,573；LangBot、sellbird 和 Decepticon 把 Agent 接进聊天群、销售邮箱和渗透测试，本地 AI 工作室 locally-uncensored 首次上榜。
