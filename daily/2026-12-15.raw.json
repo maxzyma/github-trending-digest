@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-15",
+  "weekday": "周二",
+  "count": 13,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars_today": "2,731",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "rank": 2,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars_today": "1,524",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
+      "rank": 3,
+      "repo": "abhinavxd/libredesk",
+      "language": "Go",
+      "stars_today": "773",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot."
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "language": "Rust",
+      "stars_today": "131",
+      "description": "Minecraft 26.3 rewritten in Rust."
+    },
+    {
+      "rank": 5,
+      "repo": "openai/skills",
+      "language": "Python",
+      "stars_today": "99",
+      "description": "Skills Catalog for Codex"
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "language": "Python",
+      "stars_today": "500",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    },
+    {
+      "rank": 7,
+      "repo": "twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "stars_today": "3,388",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+    },
+    {
+      "rank": 8,
+      "repo": "AlexsJones/llmfit",
+      "language": "Rust",
+      "stars_today": "553",
+      "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware."
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "stars_today": "672",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+    },
+    {
+      "rank": 10,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars_today": "676",
+      "description": "The agent that grows with you"
+    },
+    {
+      "rank": 11,
+      "repo": "qbittorrent/qBittorrent",
+      "language": "C++",
+      "stars_today": "40",
+      "description": "qBittorrent BitTorrent client"
+    },
+    {
+      "rank": 12,
+      "repo": "openai/openai-cookbook",
+      "language": "Jupyter Notebook",
+      "stars_today": "70",
+      "description": "Examples and guides for using the OpenAI API"
+    },
+    {
+      "rank": 13,
+      "repo": "Genymobile/scrcpy",
+      "language": "C",
+      "stars_today": "165",
+      "description": "Display and control your Android device"
+    }
+  ]
+}
