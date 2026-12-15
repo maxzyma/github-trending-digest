@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-15](daily/2026-12-15-analysis) — HeyGen 的 AI 视频编辑器 HyperFrames 时隔 73 天回到榜首，Rust 重写的 Minecraft「Horizon」首次进入 tracker；OpenAI 的 skills 与 cookbook 两个官方仓同日在榜，其中 skills 已弃用；qBittorrent、scrcpy 等老牌工具回流，今日星数合计比昨天高出七成。
 - [2026-12-14](daily/2026-12-14-analysis) — 安全与 OSINT 工具占据榜单中段：AI 渗透测试工具 Shannon 回榜，老牌查号工具 Blackbird 和自托管客服台 Libredesk 首次进入 tracker；context-mode 连续第 5 天居首，四个回榜项目让今日榜单偏向成熟项目。
 - [2026-12-13](daily/2026-12-13-analysis) — AI 自主渗透测试系统 ARTEX 带着 FBI 通报的背景首次进入 tracker，Cloudflare 的安全审计技能同日在榜；context-mode 守住榜首，OpenBot 和 hermes-agent 回榜，自托管 Agent 平台继续占据榜单中段。
 - [2026-12-12](daily/2026-12-12-analysis) — Cloudflare、Salesforce 的官方技能包和卡兹克的个人技能合集同日在榜，context-mode 升到榜首；Zed 把界面框架 GPUI 拆成独立仓，MiniMax 的终端编码 Agent 首次进入 tracker，LangBot 以 +1,555 拿下今日最大单日涨幅。
