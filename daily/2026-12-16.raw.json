@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-16",
+  "weekday": "周三",
+  "count": 11,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars_today": "1,689",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 2,
+      "repo": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars_today": "3,188",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "rank": 3,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars_today": "671",
+      "description": "The agent that grows with you"
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "language": "Rust",
+      "stars_today": "1,215",
+      "description": "Minecraft 26.3 rewritten in Rust."
+    },
+    {
+      "rank": 5,
+      "repo": "twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "stars_today": "2,655",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
+    },
+    {
+      "rank": 6,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars_today": "589",
+      "description": "An agentic skills framework &amp; software development methodology that works."
+    },
+    {
+      "rank": 7,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars_today": "970",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+    },
+    {
+      "rank": 8,
+      "repo": "shiyu-coder/Kronos",
+      "language": "Python",
+      "stars_today": "109",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets"
+    },
+    {
+      "rank": 9,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars_today": "904",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 10,
+      "repo": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "stars_today": "616",
+      "description": "A fast, native Microsoft Teams chat client."
+    },
+    {
+      "rank": 11,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars_today": "232",
+      "description": "OpenAI Plugins"
+    }
+  ]
+}
