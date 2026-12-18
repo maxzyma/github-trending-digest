@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-18](daily/2026-12-18-analysis) — Google 官方 gemini-skills 首次上榜，与 OpenAI、Matt Pocock、superpowers 等五个编码 Agent 技能仓同日在榜；openpilot 发布 1.0 后时隔 171 天回榜，Fiber、Trivy、Passenger 三个开发者工具继续在榜。
 - [2026-12-17](daily/2026-12-17-analysis) — openai/plugins 从 #11 升到榜首，claude-code-best-practice 时隔 174 天回榜，编码 Agent 技能仓占前五中的三席；跨平台 C# IDE Passenger 首次上榜，Trivy、Fiber、vLLM Ascend 三个成熟开发者项目同日进榜。
 - [2026-12-16](daily/2026-12-16-analysis) — AI 红队 Agent Decepticon 六天后回榜即登顶，HyperFrames 以 +3,188 领涨；superpowers、mattpocock/skills 和 openai/plugins 三个技能仓同日回流；Rust 原生重写再添一员，非官方 Teams 客户端 rusty-teams 首次上榜。
 - [2026-12-15](daily/2026-12-15-analysis) — HeyGen 的 AI 视频编辑器 HyperFrames 时隔 73 天回到榜首，Rust 重写的 Minecraft「Horizon」首次进入 tracker；OpenAI 的 skills 与 cookbook 两个官方仓同日在榜，其中 skills 已弃用；qBittorrent、scrcpy 等老牌工具回流，今日星数合计比昨天高出七成。
