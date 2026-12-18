@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-18",
+  "weekday": "周五",
+  "count": 11,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars_today": "1,248",
+      "description": "OpenAI Plugins"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars_today": "1,347",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "language": "HTML",
+      "stars_today": "1,265",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect"
+    },
+    {
+      "rank": 4,
+      "repo": "google-gemini/gemini-skills",
+      "language": "Python",
+      "stars_today": "265",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions"
+    },
+    {
+      "rank": 5,
+      "repo": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "stars_today": "670",
+      "description": "A fast, native Microsoft Teams chat client."
+    },
+    {
+      "rank": 6,
+      "repo": "gofiber/fiber",
+      "language": "Go",
+      "stars_today": "385",
+      "description": "⚡️ Express inspired web framework written in Go"
+    },
+    {
+      "rank": 7,
+      "repo": "commaai/openpilot",
+      "language": "Python",
+      "stars_today": "218",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+    },
+    {
+      "rank": 8,
+      "repo": "aquasecurity/trivy",
+      "language": "Go",
+      "stars_today": "369",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+    },
+    {
+      "rank": 9,
+      "repo": "Zaneris/passenger",
+      "language": "C#",
+      "stars_today": "386",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use."
+    },
+    {
+      "rank": 10,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars_today": "1,419",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 11,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars_today": "571",
+      "description": "An agentic skills framework &amp; software development methodology that works."
+    }
+  ]
+}
