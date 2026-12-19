@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-19](daily/2026-12-19-analysis) — 编码 Agent 技能仓连续第四天占据榜单前排，新上榜的 Cinetic 让 Agent 直接做产品发布短片；Unity Catalog、PhysicsNeMo、vLLM Ascend 三个数据与 AI 基础设施项目同日出现，PHP 发布 8.6.1 安全版本后回榜。
 - [2026-12-18](daily/2026-12-18-analysis) — Google 官方 gemini-skills 首次上榜，与 OpenAI、Matt Pocock、superpowers 等五个编码 Agent 技能仓同日在榜；openpilot 发布 1.0 后时隔 171 天回榜，Fiber、Trivy、Passenger 三个开发者工具继续在榜。
 - [2026-12-17](daily/2026-12-17-analysis) — openai/plugins 从 #11 升到榜首，claude-code-best-practice 时隔 174 天回榜，编码 Agent 技能仓占前五中的三席；跨平台 C# IDE Passenger 首次上榜，Trivy、Fiber、vLLM Ascend 三个成熟开发者项目同日进榜。
 - [2026-12-16](daily/2026-12-16-analysis) — AI 红队 Agent Decepticon 六天后回榜即登顶，HyperFrames 以 +3,188 领涨；superpowers、mattpocock/skills 和 openai/plugins 三个技能仓同日回流；Rust 原生重写再添一员，非官方 Teams 客户端 rusty-teams 首次上榜。
