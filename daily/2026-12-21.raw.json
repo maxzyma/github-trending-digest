@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "weekday": "周一",
+  "count": 13,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars_today": "1,240",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
+      "rank": 2,
+      "repo": "HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "stars_today": "327",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required."
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars_today": "1,369",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "rank": 4,
+      "repo": "ag-ui-protocol/ag-ui",
+      "language": "TypeScript",
+      "stars_today": "57",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications."
+    },
+    {
+      "rank": 5,
+      "repo": "1jehuang/jcode",
+      "language": "Rust",
+      "stars_today": "180",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+    },
+    {
+      "rank": 6,
+      "repo": "antirez/ds4",
+      "language": "C",
+      "stars_today": "202",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm"
+    },
+    {
+      "rank": 7,
+      "repo": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "stars_today": "613",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "language": "Python",
+      "stars_today": "352",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development."
+    },
+    {
+      "rank": 9,
+      "repo": "SnailSploit/Claude-Red",
+      "language": "Python",
+      "stars_today": "188",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 10,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars_today": "533",
+      "description": "High performance self-hosted photo and video management solution."
+    },
+    {
+      "rank": 11,
+      "repo": "immich-app/immich",
+      "language": "TypeScript",
+      "stars_today": "682",
+      "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "rank": 12,
+      "repo": "openhackai/OpenHack",
+      "language": "TypeScript",
+      "stars_today": "511",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages."
+    },
+    {
+      "rank": 13,
+      "repo": "debpalash/VoiceStudio",
+      "language": "Python",
+      "stars_today": "659",
+      "description": ""
+    }
+  ]
+}
