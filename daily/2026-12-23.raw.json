@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-23",
+  "weekday": "周三",
+  "count": 20,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars_today": "2,518",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars_today": "2,312",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+    },
+    {
+      "rank": 3,
+      "repo": "deepseek-ai/3FS",
+      "language": "C++",
+      "stars_today": "568",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+    },
+    {
+      "rank": 4,
+      "repo": "google/skills",
+      "language": "Python",
+      "stars_today": "117",
+      "description": "Agent Skills for Google products and technologies"
+    },
+    {
+      "rank": 5,
+      "repo": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "stars_today": "828",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    },
+    {
+      "rank": 6,
+      "repo": "HKUDS/Vibe-Trading",
+      "language": "Python",
+      "stars_today": "838",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "rank": 7,
+      "repo": "NVIDIA/garak",
+      "language": "Python",
+      "stars_today": "1,025",
+      "description": "the LLM vulnerability scanner"
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "language": "Python",
+      "stars_today": "510",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible."
+    },
+    {
+      "rank": 9,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars_today": "63",
+      "description": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "rank": 10,
+      "repo": "openhackai/OpenHack",
+      "language": "TypeScript",
+      "stars_today": "1,089",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
+    },
+    {
+      "rank": 11,
+      "repo": "MengTo/Skills",
+      "language": "HTML",
+      "stars_today": "920",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+    },
+    {
+      "rank": 12,
+      "repo": "1jehuang/jcode",
+      "language": "Rust",
+      "stars_today": "338",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+    },
+    {
+      "rank": 13,
+      "repo": "twbs/bootstrap",
+      "language": "JavaScript",
+      "stars_today": "22",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars_today": "432",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola."
+    },
+    {
+      "rank": 15,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars_today": "802",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+    },
+    {
+      "rank": 16,
+      "repo": "earendil-works/pi",
+      "language": "TypeScript",
+      "stars_today": "321",
+      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow."
+    },
+    {
+      "rank": 17,
+      "repo": "Jakubantalik/transitions.dev",
+      "language": "HTML",
+      "stars_today": "127",
+      "description": "Next generation frontend tooling. It's fast!"
+    },
+    {
+      "rank": 18,
+      "repo": "vitejs/vite",
+      "language": "TypeScript",
+      "stars_today": "42",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent."
+    },
+    {
+      "rank": 19,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars_today": "1,949",
+      "description": "real time face swap and one-click video deepfake with only a single image"
+    },
+    {
+      "rank": 20,
+      "repo": "hacksider/Deep-Live-Cam",
+      "language": "Python",
+      "stars_today": "417",
+      "description": ""
+    }
+  ]
+}
