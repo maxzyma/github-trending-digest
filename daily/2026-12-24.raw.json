@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-24",
+  "weekday": "周四",
+  "count": 23,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "mlflow/mlflow",
+      "language": "Python",
+      "stars_today": "14",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data."
+    },
+    {
+      "rank": 2,
+      "repo": "pydantic/pydantic",
+      "language": "Python",
+      "stars_today": "34",
+      "description": "Data validation using Python type hints"
+    },
+    {
+      "rank": 3,
+      "repo": "apache/kafka",
+      "language": "Java",
+      "stars_today": "17",
+      "description": "Apache Kafka - A distributed event streaming platform"
+    },
+    {
+      "rank": 4,
+      "repo": "solidjs/solid",
+      "language": "TypeScript",
+      "stars_today": "24",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces."
+    },
+    {
+      "rank": 5,
+      "repo": "sveltejs/svelte",
+      "language": "JavaScript",
+      "stars_today": "45",
+      "description": "web development for the rest of us"
+    },
+    {
+      "rank": 6,
+      "repo": "golang/go",
+      "language": "Go",
+      "stars_today": "5",
+      "description": "The Go programming language"
+    },
+    {
+      "rank": 7,
+      "repo": "dmlc/xgboost",
+      "language": "C++",
+      "stars_today": "55",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow"
+    },
+    {
+      "rank": 8,
+      "repo": "vllm-project/vllm",
+      "language": "Python",
+      "stars_today": "139",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs"
+    },
+    {
+      "rank": 9,
+      "repo": "n8n-io/n8n",
+      "language": "TypeScript",
+      "stars_today": "17",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "rank": 10,
+      "repo": "electron/electron",
+      "language": "C++",
+      "stars_today": "4",
+      "description": ""
+    },
+    {
+      "rank": 11,
+      "repo": "eslint/eslint",
+      "language": "JavaScript",
+      "stars_today": "649",
+      "description": "Find and fix problems in your JavaScript code."
+    },
+    {
+      "rank": 12,
+      "repo": "ruvnet/RuView",
+      "language": "Rust",
+      "stars_today": "14",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+    },
+    {
+      "rank": 13,
+      "repo": "gohugoio/hugo",
+      "language": "Go",
+      "stars_today": "1,249",
+      "description": "The world’s fastest framework for building websites."
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars_today": "7",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "rank": 15,
+      "repo": "mongodb/mongo",
+      "language": "C++",
+      "stars_today": "23",
+      "description": "The MongoDB Database"
+    },
+    {
+      "rank": 16,
+      "repo": "keycloak/keycloak",
+      "language": "Java",
+      "stars_today": "851",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services"
+    },
+    {
+      "rank": 17,
+      "repo": "kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "stars_today": "2,957",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "rank": 18,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars_today": "526",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+    },
+    {
+      "rank": 19,
+      "repo": "earendil-works/pi",
+      "language": "TypeScript",
+      "stars_today": "34",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+    },
+    {
+      "rank": 20,
+      "repo": "appwrite/appwrite",
+      "language": "TypeScript",
+      "stars_today": "414",
+      "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more"
+    },
+    {
+      "rank": 21,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars_today": "150",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible."
+    },
+    {
+      "rank": 22,
+      "repo": "mrdoob/three.js",
+      "language": "JavaScript",
+      "stars_today": "4",
+      "description": "JavaScript 3D Library."
+    },
+    {
+      "rank": 23,
+      "repo": "evanw/esbuild",
+      "language": "Go",
+      "stars_today": "",
+      "description": "An extremely fast bundler for the web"
+    }
+  ]
+}
