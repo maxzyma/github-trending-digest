@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-25](daily/2026-12-25-analysis) — Anthropic 的 sandbox-runtime 和 Pydantic 的 Monty 首次进入本追踪，给 AI 写的代码加隔离成为今天的新看点；Google 的 Gemini 技能库 DemoLab 排到第二；LiteLLM 12-18 公布两份严重级漏洞公告，自建网关应先升级。
 - [2026-12-24](daily/2026-12-24-analysis) — MLflow、Kafka、Electron、three.js 等 11 个成熟开源项目首次进入本追踪；Keycloak、n8n、Appwrite、Hugo 近期都发布了安全修复，自托管用户应先核对版本；NOCA 发布 v0.0.2，日增仍是全榜第一。
 - [2026-12-23](daily/2026-12-23-analysis) — NVIDIA 的电脑操作 Agent 工具包 NOCA 首次上榜即登顶；设计与动效类技能占 4 席，ui-ux-pro-max-skill 和 transitions.dev 是新面孔；reverse-api-engineer 让 Agent 把网站流量变成 API 客户端；Bootstrap 首次进入本追踪，Vite 时隔 199 天回榜。
 - [2026-12-22](daily/2026-12-22-analysis) — 4 个 Agent 技能仓同日在榜，MengTo/Skills 和 scenario-labs/skills 把技能做到设计、媒体生成这类具体行当；NVIDIA 的 LLM 漏洞扫描器 garak 和 OpenHack 一个查模型、一个打应用；DeepSeek 3FS 发布 vnext 分支带着纠删码和 KVCache 客户端回到视野，Echo Show 5 刷机固件 TECHO5 首次上榜。
