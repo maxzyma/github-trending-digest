@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-27](daily/2026-12-27-analysis) — AI 新闻日报工具 Horizon 连续两天居首，2D 游戏素材技能 agent-sprite-forge 升到第 2；Anthropic 的 claude-code-action 和 Google 的求解器 OR-Tools 首次进入本追踪。使用 claude-code-action 的团队先确认版本不低于 v1.0.298。
 - [2026-12-26](daily/2026-12-26-analysis) — AI 新闻日报工具 Horizon 从第 17 升到榜首；手机端 Agent 客户端 dsh-Go 首次进入本追踪，日增 2,375 为全榜最高；echo-dot-assist 能把旧 Echo 音箱改成 Home Assistant 的本地语音终端，动手前要接受设备清空和变砖的风险。
 - [2026-12-25](daily/2026-12-25-analysis) — Anthropic 的 sandbox-runtime 和 Pydantic 的 Monty 首次进入本追踪，给 AI 写的代码加隔离成为今天的新看点；Google 的 Gemini 技能库 DemoLab 排到第二；LiteLLM 12-18 公布两份严重级漏洞公告，自建网关应先升级。
 - [2026-12-24](daily/2026-12-24-analysis) — MLflow、Kafka、Electron、three.js 等 11 个成熟开源项目首次进入本追踪；Keycloak、n8n、Appwrite、Hugo 近期都发布了安全修复，自托管用户应先核对版本；NOCA 发布 v0.0.2，日增仍是全榜第一。
