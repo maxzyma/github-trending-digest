@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-27",
+  "weekday": "周日",
+  "count": 15,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars_today": "1,276",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars_today": "512",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "rank": 3,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars_today": "1,299",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+    },
+    {
+      "rank": 4,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars_today": "207",
+      "description": "Google's Operations Research tools:"
+    },
+    {
+      "rank": 5,
+      "repo": "kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "stars_today": "1,380",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+    },
+    {
+      "rank": 6,
+      "repo": "anthropics/claude-code-action",
+      "language": "TypeScript",
+      "stars_today": "253",
+      "description": "The Open Standard for Generative UI"
+    },
+    {
+      "rank": 7,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars_today": "938",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible."
+    },
+    {
+      "rank": 8,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars_today": "433",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+    },
+    {
+      "rank": 9,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars_today": "740",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
+    },
+    {
+      "rank": 10,
+      "repo": "future-agi/future-agi",
+      "language": "Python",
+      "stars_today": "906",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+    },
+    {
+      "rank": 11,
+      "repo": "sergebulaev/linkedin-skills",
+      "language": "Python",
+      "stars_today": "71",
+      "description": "An open source design system that's fully customizable and agent ready"
+    },
+    {
+      "rank": 12,
+      "repo": "meta/astryx",
+      "language": "TypeScript",
+      "stars_today": "183",
+      "description": "收录某些奇怪的视频。"
+    },
+    {
+      "rank": 13,
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "language": "JavaScript",
+      "stars_today": "930",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "rank": 14,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars_today": "71",
+      "description": "Web UI for the pi coding agent"
+    },
+    {
+      "rank": 15,
+      "repo": "agegr/pi-web",
+      "language": "TypeScript",
+      "stars_today": "157",
+      "description": ""
+    }
+  ]
+}
