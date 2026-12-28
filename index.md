@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-28](daily/2026-12-28-analysis) — AI 新闻日报工具 Horizon 连续三天居首，Agent-Reach 时隔 62 天回榜并拿下全榜最高日增；HeyPuter/everything、Lusor、Moltskin-Browser 和 NVIDIA Warp 首次进入本追踪。pi-web 用户请直接升到 v0.26.1，前两个版本在部分 Docker 环境里无法启动。
 - [2026-12-27](daily/2026-12-27-analysis) — AI 新闻日报工具 Horizon 连续两天居首，2D 游戏素材技能 agent-sprite-forge 升到第 2；Anthropic 的 claude-code-action 和 Google 的求解器 OR-Tools 首次进入本追踪。使用 claude-code-action 的团队先确认版本不低于 v1.0.298。
 - [2026-12-26](daily/2026-12-26-analysis) — AI 新闻日报工具 Horizon 从第 17 升到榜首；手机端 Agent 客户端 dsh-Go 首次进入本追踪，日增 2,375 为全榜最高；echo-dot-assist 能把旧 Echo 音箱改成 Home Assistant 的本地语音终端，动手前要接受设备清空和变砖的风险。
 - [2026-12-25](daily/2026-12-25-analysis) — Anthropic 的 sandbox-runtime 和 Pydantic 的 Monty 首次进入本追踪，给 AI 写的代码加隔离成为今天的新看点；Google 的 Gemini 技能库 DemoLab 排到第二；LiteLLM 12-18 公布两份严重级漏洞公告，自建网关应先升级。
