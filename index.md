@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2026-12-30](daily/2026-12-30-analysis) — 做游戏美术、视频和网页设计的 Agent 工具占了 3 席，RAGFlow、hermes-agent 等 5 个老面孔回榜。新上榜的 raea 能让 AI 写代码做视频，但作者正准备换掉它的 React 和 Bevy 底层，长期项目先锁定 0.2.0。
 - [2026-12-29](daily/2026-12-29-analysis) — agent-sprite-forge 升至榜首，把 Agent 接到微信、手机、浏览器和社交平台的工具占了 4 席。新面孔 agent-wechat 的多名用户报告，12-27 晚上微信号被限制扫码登录，主力号先不要接入。
 - [2026-12-28](daily/2026-12-28-analysis) — AI 新闻日报工具 Horizon 连续三天居首，Agent-Reach 时隔 62 天回榜并拿下全榜最高日增；HeyPuter/everything、Lusor、Moltskin-Browser 和 NVIDIA Warp 首次进入本追踪。pi-web 用户请直接升到 v0.26.1，前两个版本在部分 Docker 环境里无法启动。
 - [2026-12-27](daily/2026-12-27-analysis) — AI 新闻日报工具 Horizon 连续两天居首，2D 游戏素材技能 agent-sprite-forge 升到第 2；Anthropic 的 claude-code-action 和 Google 的求解器 OR-Tools 首次进入本追踪。使用 claude-code-action 的团队先确认版本不低于 v1.0.298。
