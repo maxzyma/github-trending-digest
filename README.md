@@ -1,60 +1,25 @@
 # GitHub Trending Digest
 
-Daily deep analysis of GitHub Trending: what is trending, why it is spreading, and how reliable the signal is.
+Read the [daily reports](daily/), [weekly reports](weekly/), or [monthly reports](monthly/) to see which projects attracted attention and what evidence supports their use. Compare a daily analysis with the list for the same date to distinguish a change in rank from a change in adoption.
 
-Published site: <https://trending.theuntold.ai/>
+## Find a report
 
-Sister site: <https://theuntold.ai/> — AI-era critical media analysis, sharing the same visual identity.
+| File | What it contains |
+|---|---|
+| `daily/YYYY-MM-DD.raw.json` | The captured GitHub Trending snapshot, when available |
+| `daily/YYYY-MM-DD.md` | The ranked list for that date |
+| `daily/YYYY-MM-DD-analysis.md` | Project analysis, evidence and risk tags |
+| `weekly/YYYY-WNN.md` | Recurring projects and changes across the week |
+| `monthly/YYYY-MM.md` | Trends across the month |
 
-## What This Is
+The [report index](index.md) groups summaries by period. Its links use published paths without the Markdown extension. To read a report in this repository, open the corresponding directory above and select the file ending in `.md`. Some historical entries have only a summary. A missing snapshot cannot be reconstructed by fetching today's ranking.
 
-GitHub Trending Digest publishes daily, weekly, and monthly analysis of GitHub Trending. It is not only a ranked list. The analysis explains the projects, the surrounding community signal, and the risks behind fast-moving star growth.
+## How to assess the evidence
 
-The goal is to help readers answer three questions:
+Star growth measures attention. For a new project, compare that growth with the issue history, pull requests, contributor concentration and signs of use. The reports also draw on Hacker News, X, Reddit and specialist communities when discussions are available. Risk tags flag issues such as licensing, dependency, cost, privacy and maintenance.
 
-- What appeared on GitHub Trending today?
-- Which projects or technical themes are worth paying attention to?
-- Which popularity signals need cautious interpretation?
+## Archive and reuse
 
-## How To Read
+The [capture workflow](.github/workflows/capture-trending.yml) saves raw snapshots. To reproduce a report collection, select a Git revision and read the index and Markdown files at that same revision. Preserve the front matter when copying reports. The [metadata generator](previews/gen-frontmatter.py) extracts titles, counts and risk tags from the text.
 
-- `daily/YYYY-MM-DD.md`: raw daily GitHub Trending list.
-- `daily/YYYY-MM-DD-analysis.md`: deep daily analysis with new-project grounding and risk tags.
-- `weekly/YYYY-WNN.md`: weekly synthesis across daily reports.
-- `monthly/YYYY-MM.md`: monthly synthesis.
-- `index.md`: site index used by GitHub Pages.
-
-## Method
-
-For newly tracked projects, the analysis checks more than README claims:
-
-- GitHub stars, subscribers/watchers, issues, pull requests, and contributor concentration.
-- Hacker News discussion when available.
-- X/Twitter propagation and author or KOL amplification.
-- Reddit and vertical community feedback where discoverable.
-- Risk tags such as `vanity`, `compliance`, `cost`, `dependency`, `privacy`, `stability`, and `bus_factor`.
-
-Trending is treated as a short-term attention signal, not proof of real adoption. High stars can be meaningful, but the analysis also looks for grounding in usage, issues, external discussion, and maintenance activity.
-
-## Repository Layout
-
-```text
-github-trending-digest/
-├── README.md          # Human-facing project overview
-├── CLAUDE.md          # Claude generation rules and content templates
-├── _config.yml        # Jekyll site config
-├── _layouts/          # Jekyll layouts
-├── assets/            # CSS and brand assets
-├── index.md           # Site home page
-├── daily/             # Daily raw lists and deep analysis
-├── weekly/            # Weekly reports
-├── monthly/           # Monthly reports
-├── outbox/            # Local DingTalk-derived messages, not public content
-└── repos/             # Local submodules for source analysis, excluded from Pages
-```
-
-## Maintainers
-
-Content generation rules live in `CLAUDE.md`. DingTalk publishing and webhook workflow rules live in the `github-trends` skill.
-
-Keep this README focused on human readers. Do not add agent runbooks, generation templates, webhook details, or brittle parser constraints here.
+This repository publishes the archive without building a GitHub Pages site. [latest.json](latest.json) contains a Liquid template for the latest-report feed. Consumers reading the repository directly should use the dated files for data. [CLAUDE.md](CLAUDE.md) documents the editorial conventions and index format.

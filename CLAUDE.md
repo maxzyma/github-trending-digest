@@ -308,12 +308,6 @@ After writing an analysis file, run:
 python3 previews/gen-frontmatter.py --apply daily/YYYY-MM-DD-analysis.md
 ```
 
-If running from the workspace root instead of this repository root, use:
-
-```bash
-python3 publications/github-trending-digest/previews/gen-frontmatter.py --apply publications/github-trending-digest/daily/YYYY-MM-DD-analysis.md
-```
-
 The script extracts title, subtitle, counts, new repos, updated repos, and risk tags. Do not hand-maintain YAML unless the script cannot run.
 
 ## Index Maintenance
@@ -332,7 +326,7 @@ After publishing a document, insert the newest link as the first item under the 
 - Use shallow clones when possible.
 - Do not clone mature, well-known projects solely for lightweight tracker entries.
 - Existing submodules should not be duplicated.
-- `repos/` is excluded from GitHub Pages builds.
+- Keep source checkouts in `repos/` separate from the report files.
 
 ## Tone
 
