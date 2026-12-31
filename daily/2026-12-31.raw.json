@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-31",
+  "weekday": "周四",
+  "count": 16,
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "cursor/plugins",
+      "language": "TypeScript",
+      "stars_today": "2,574",
+      "description": "Cursor plugin specification and official plugins"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars_today": "2,326",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars_today": "1,689",
+      "description": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "rank": 4,
+      "repo": "OpenBMB/VoxCPM",
+      "language": "Python",
+      "stars_today": "495",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+    },
+    {
+      "rank": 5,
+      "repo": "pbakaus/impeccable",
+      "language": "Rust",
+      "stars_today": "1,065",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars_today": "2,052",
+      "description": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "rank": 7,
+      "repo": "infiniflow/ragflow",
+      "language": "Go",
+      "stars_today": "635",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+      "rank": 8,
+      "repo": "thisnick/agent-wechat",
+      "language": "HTML",
+      "stars_today": "1,024",
+      "description": "Paused. Updates: thisnick.me/updates"
+    },
+    {
+      "rank": 9,
+      "repo": "coreyhaines31/marketingskills",
+      "language": "JavaScript",
+      "stars_today": "313",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
+    },
+    {
+      "rank": 10,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars_today": "403",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+    },
+    {
+      "rank": 11,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars_today": "515",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "rank": 12,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars_today": "541",
+      "description": "An agentic skills framework &amp; software development methodology that works."
+    },
+    {
+      "rank": 13,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "stars_today": "1,170",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series."
+    },
+    {
+      "rank": 14,
+      "repo": "yushui2022/Moltskin-Browser",
+      "language": "Python",
+      "stars_today": "520",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP)."
+    },
+    {
+      "rank": 15,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars_today": "776",
+      "description": "The agent that grows with you"
+    },
+    {
+      "rank": 16,
+      "repo": "togg53192-cmd/jailbreaks",
+      "language": "",
+      "stars_today": "1,164",
+      "description": "LIST OF ALL MY JAILBREAKS"
+    }
+  ]
+}
