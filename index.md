@@ -48,6 +48,7 @@ title: GitHub Trending Digest
 
 ## Daily Analysis
 
+- [2027-01-02](daily/2027-01-02-analysis) — 显卡解锁工具 nv-uefi-unlocker 登顶，本地跑模型的工具占了 4 席。新上榜的 Motty 把 SSH、传文件、远程桌面和 AI 助手放进一个窗口，网页动效库 React Bits 首次进入本榜。Firecrawl 自建用户注意，有人报告文档推荐的版本现在构建失败。
 - [2027-01-01](daily/2027-01-01-analysis) — agent-sprite-forge 重回榜首，新上榜的 MiniCPM-o 5.5 能边听边看边说、同时调用工具，32 GB 显存可以本地实时对话。raea 换了底层，旧作品在新版里打不开。maigret 时隔半年回榜，可查网站从一万个增加到三万多个。
 - [2026-12-31](daily/2026-12-31-analysis) — Cursor 官方插件库回榜即登顶，Agent 技能与插件占 4 席，MinerU、Firecrawl 等 8 个老面孔回来。新上榜的 nv-uefi-unlocker 能解除 GeForce 显卡的 AI 算力限制，出图和做视频可能变快，跑量化大模型几乎没变化。agent-wechat 已暂停并撤下安装包。
 - [2026-12-30](daily/2026-12-30-analysis) — 做游戏美术、视频和网页设计的 Agent 工具占了 3 席，RAGFlow、hermes-agent 等 5 个老面孔回榜。新上榜的 raea 能让 AI 写代码做视频，但作者正准备换掉它的 React 和 Bevy 底层，长期项目先锁定 0.2.0。
